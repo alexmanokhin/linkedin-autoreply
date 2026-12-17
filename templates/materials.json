@@ -1,0 +1,10 @@
+{
+  "GUIDE": {
+    "words": ["GUIDE", "PLAYBOOK"],
+    "text": "Hey {first}, thanks for asking!\n\nAs promised, the guide: https://YOUR-SITE.com/guide\n\nQuick question: are you doing this solo or with a team?"
+  },
+  "CHECKLIST": {
+    "words": ["CHECKLIST"],
+    "text": "Hi {first}, thanks for the message!\n\nHere is the checklist: https://YOUR-SITE.com/checklist\n\nWhat made you look for it right now?"
+  }
+}

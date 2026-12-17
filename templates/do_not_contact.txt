@@ -1,0 +1,2 @@
+# One per line: a LinkedIn profile link or a full name. The bot never writes to them.
+# Put here your clients, friends, colleagues and everyone who already booked a call.
