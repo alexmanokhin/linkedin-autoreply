@@ -15,8 +15,12 @@ git clone https://github.com/alexmanokhin/linkedin-autoreply ~/.claude/skills/li
 
 **Важно.** Правила LinkedIn запрещают автоматизацию, аккаунт могут ограничить. Используй на свой риск и только для ответов тем, кто написал сам. Бот зависит от разметки сайта и может сломаться, когда LinkedIn её поменяет. Проект не связан с LinkedIn.
 
+**Статус: первая версия.** Чтение и предпросмотр проверены на настоящем LinkedIn, отправка на локальной копии его страниц. Начни с предпросмотра и сверь первые отправленные сообщения с самой перепиской.
+
 ## In English
 
 A Claude Code skill that runs a LinkedIn auto-replier on your own Mac: it sends the promised material to people who left a keyword, answers replies by your playbook, filters pitches in connection requests, sends follow-ups and pings you in Telegram when a human is needed. It starts in preview mode and sends nothing until you switch it on. LinkedIn's terms prohibit automation, so your account may be restricted: use it at your own risk and only to answer people who contacted you first. Not affiliated with LinkedIn.
+
+First version: reading and preview were tested on the real LinkedIn, sending was tested on a local copy of its pages. Start with the preview and check the first sent messages yourself.
 
 MIT

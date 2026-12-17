@@ -512,9 +512,13 @@ async def doctor():
     tg = os.getenv("TG_BOT_TOKEN") and os.getenv("TG_CHAT_ID")
     line(tg, "Telegram is set in .env" if tg else "no Telegram in .env: without it you only learn about problems from data/bot.log", False)
     start_chrome(CFG["chrome_port"], CFG["chrome_profile"])
-    c = await Page.open(CFG["chrome_port"])
     try:
+        c = await Page.open(CFG["chrome_port"])
         rows = await c.inbox()
+    except Exception as e:
+        line(False, f"Chrome does not respond ({type(e).__name__}). Look at its window: macOS may be asking for the keychain password")
+        return False
+    try:
         try:
             await c.check()
             line(True, "LinkedIn is logged in, no warnings")
